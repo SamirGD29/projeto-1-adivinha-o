@@ -9,13 +9,13 @@ class Program
 
         while (jogarNovamente == 1)
         {
-            Console.WriteLine("=== JOGO DE ADIVINHACAO ===");
+            Console.WriteLine("=== JOGO DE ADIVINHAÇÃO ===");
             Console.WriteLine("Escolha a dificuldade:");
-            Console.WriteLine("1 - Facil (1 a 10)");
-            Console.WriteLine("2 - Medio (1 a 100)");
-            Console.WriteLine("3 - Dificil (1 a 1000)");
+            Console.WriteLine("1 - Fácil (1 a 10)");
+            Console.WriteLine("2 - Médio (1 a 100)");
+            Console.WriteLine("3 - Difícil (1 a 1000)");
 
-            Console.Write("Opcao: ");
+            Console.Write("Opção: ");
             int dificuldade = int.Parse(Console.ReadLine());
 
             int limite = 100;
@@ -34,7 +34,7 @@ class Program
             }
             else
             {
-                Console.WriteLine("Opcao invalida!");
+                Console.WriteLine("Opção inválida!");
                 continue;
             }
 
@@ -44,8 +44,8 @@ class Program
             int tentativas = 0;
             int maxTentativas = 10;
 
-            Console.WriteLine("\nTente adivinhar o numero!");
-            Console.WriteLine("Voce tem " + maxTentativas + " tentativas.");
+            Console.WriteLine("\nTente adivinhar o número!");
+            Console.WriteLine("Você tem " + maxTentativas + " tentativas.");
 
             while (palpite != secreto && tentativas < maxTentativas)
             {
@@ -56,30 +56,30 @@ class Program
 
                 if (palpite < secreto)
                 {
-                    Console.WriteLine("O numero e maior!");
+                    Console.WriteLine("O número é maior!");
                 }
                 else if (palpite > secreto)
                 {
-                    Console.WriteLine("O numero e menor!");
+                    Console.WriteLine("O número é menor!");
                 }
                 else
                 {
-                    Console.WriteLine("Parabens! Voce acertou!");
+                    Console.WriteLine("Parabéns! Você acertou!");
                     Console.WriteLine("Tentativas: " + tentativas);
                 }
             }
 
             if (palpite != secreto)
             {
-                Console.WriteLine("\nVoce perdeu!");
-                Console.WriteLine("O numero secreto era: " + secreto);
+                Console.WriteLine("\nVocê perdeu!");
+                Console.WriteLine("O número secreto era: " + secreto);
             }
 
             Console.WriteLine("\nDeseja jogar novamente?");
             Console.WriteLine("1 - Sim");
             Console.WriteLine("2 - Nao");
 
-            Console.Write("Opcao: ");
+            Console.Write("Opção: ");
             jogarNovamente = int.Parse(Console.ReadLine());
 
             Console.WriteLine();
